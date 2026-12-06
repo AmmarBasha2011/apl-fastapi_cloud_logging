@@ -1,0 +1,20 @@
+{
+  "name": "fastapi_cloud_logging",
+  "package": "fastapi-cloud-logging",
+  "version": "1.0.0",
+  "title": "مكتبة fastapi_cloud_logging — مكتبة fastapi_cloud_logging للغة APL للغة APL",
+  "description": "مكتبة fastapi_cloud_logging للغة APL. كلمات عربية للغة APL تلف حزمة fastapi_cloud_logging.",
+  "entry": "fastapi_cloud_logging_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "fastapi-cloud-logging"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "fastapi_cloud_logging"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-fastapi_cloud_logging"
+}
